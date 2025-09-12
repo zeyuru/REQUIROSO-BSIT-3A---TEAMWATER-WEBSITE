@@ -7,13 +7,16 @@
 }
 
 body {
-    background: linear-gradient(to bottom, #0077b6, #00b4d8, #0077b6);
+    background: url("waterfall-DoE9GG9q.svg") no-repeat center center fixed,
+                linear-gradient(to bottom, #0077b6, #00b4d8, #0077b6);
+    background-size: cover;
     color: white;
     line-height: 1.6;
     position: relative;
     overflow-x: hidden;
 }
 
+/* mao ni ang mga bubble'2 sa background */
 body::before {
     content: '';
     position: fixed;
@@ -30,6 +33,9 @@ body::before {
     z-index: -1;
     animation: waterMovement 20s infinite linear;
 }
+
+
+
 
 @keyframes waterMovement {
     0% {
